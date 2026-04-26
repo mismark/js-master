@@ -1,0 +1,6 @@
+let obj = { name: "John" };
+
+let json = JSON.stringify(obj);
+let parsed = JSON.parse(json);
+
+console.log(json, parsed);
